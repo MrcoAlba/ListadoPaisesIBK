@@ -1,0 +1,113 @@
+# ==========================
+# Xcode
+# ==========================
+DerivedData/
+Build/
+build/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+
+# Xcode user data
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+*.xcscmblueprint
+
+# ==========================
+# Swift / SwiftPM
+# ==========================
+.swiftpm/
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
+
+# Swift build artifacts
+.build/
+Packages/
+Package.resolved
+
+# ==========================
+# CocoaPods
+# ==========================
+Pods/
+Podfile.lock
+# Si se requiere lock, descomenta
+# !Podfile.lock
+
+# ==========================
+# Carthage
+# ==========================
+Carthage/Build/
+Carthage/Checkouts/
+
+# ==========================
+# Accio
+# ==========================
+Dependencies/
+.accio/
+
+# ==========================
+# SPM xcode metadata
+# ==========================
+.project/
+.workspace/
+
+# ==========================
+# iOS specific
+# ==========================
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# ==========================
+# Simulator logs
+# ==========================
+*.deviceinfo
+*.crash
+*.log
+
+# ==========================
+# macOS system junk
+# ==========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# ==========================
+# SwiftData
+# ==========================
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# ==========================
+# Fastlane (si lo usas)
+# ==========================
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# ==========================
+# SPM Artifacts
+# ==========================
+.artifacts/
+
+# ==========================
+# Env / secrets
+# ==========================
+*.env
+*.env.*
+
+# ==========================
+# Editor
+# ==========================
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ==========================
+# Archives
+# ==========================
+*.xcarchive
