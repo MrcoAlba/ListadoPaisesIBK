@@ -11,7 +11,7 @@ import SwiftUI
 struct ListadorDePaisesMrcoApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            AppRouter()
         }
     }
 }
