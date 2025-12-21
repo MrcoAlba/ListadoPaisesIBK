@@ -2,7 +2,7 @@
 //  CurrentCountryPresentation.swift
 //  ListadorDePaisesMrco
 //
-//  Created by Matias on 21/12/25.
+//  Created by Marco Antonio Landauro Alba on 21/12/25.
 //
 
 import Foundation
@@ -16,4 +16,18 @@ struct CurrentCountryPresentation{
 }
 
 
-
+extension CurrentCountryPresentation{
+    
+    static let currentCountry = CurrentCountryPresentation(
+        commonName: "Peru",
+            officialName: "Republic of Peru",
+            flagURL: "https://flagcdn.com/w320/pe.png",
+            flagEmoji: "🇵🇪",
+            borderCountries: [
+                CountryPresentation.chileMock,
+                CountryPresentation.boliviaMock,
+                CountryPresentation.ecuadorMock
+            ]
+    )
+    
+}
