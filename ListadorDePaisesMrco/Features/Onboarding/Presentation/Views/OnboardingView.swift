@@ -8,7 +8,9 @@
 import SwiftUI
 
 struct OnboardingView: View {
+    let countryDetail: CurrentCountryPresentation
     var body: some View {
         Text("Onboarding")
+        
     }
 }
