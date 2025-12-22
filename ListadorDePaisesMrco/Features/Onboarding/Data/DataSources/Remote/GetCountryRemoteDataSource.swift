@@ -26,7 +26,7 @@ extension GetCountryByCca2RemoteDataSource: GetCountryByCca2RemoteDataSourceType
         
         let result = try await httpClient.makeRequest(
             endpoint: endpoint,
-            baseURL: "https://restcountries.com/v3.1/"
+            baseURL: BaseURL
         )
         
         return try decoder.decode([CountryDTO].self, from: result)
