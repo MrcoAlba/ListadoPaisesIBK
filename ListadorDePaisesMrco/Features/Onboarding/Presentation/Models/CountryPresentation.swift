@@ -21,6 +21,7 @@ struct CountryPresentation {
     let currencyNames: [String]
     let flagEmoji: String
     let flagURL: String?
+    let coatOfArmsURL: String?
     let latlng: (lat: Double, lng: Double)?
     let borderCountries: [CountryPresentation]
 }
@@ -42,6 +43,8 @@ extension CountryPresentation{
         currencyNames: ["Chilean peso"],
         flagEmoji: "🇨🇱",
         flagURL: "https://flagcdn.com/w320/cl.png",
+        coatOfArmsURL: "https://mainfacts.com/media/images/coats_of_arms/cl.png",
+        
         latlng: (lat: -35.6751, lng: -71.5430),
         borderCountries: []
     )
@@ -60,6 +63,7 @@ extension CountryPresentation{
         currencyNames: ["Bolivian boliviano"],
         flagEmoji: "🇧🇴",
         flagURL: "https://flagcdn.com/w320/bo.png",
+        coatOfArmsURL: "https://mainfacts.com/media/images/coats_of_arms/bo.png",
         latlng: (lat: -16.2902, lng: -63.5887),
         borderCountries: []
     )
@@ -78,6 +82,7 @@ extension CountryPresentation{
         currencyNames: ["United States dollar"],
         flagEmoji: "🇪🇨",
         flagURL: "https://flagcdn.com/w320/ec.png",
+        coatOfArmsURL: "https://mainfacts.com/media/images/coats_of_arms/ec.png",
         latlng: (lat: -1.8312, lng: -78.1834),
         borderCountries: []
     )
