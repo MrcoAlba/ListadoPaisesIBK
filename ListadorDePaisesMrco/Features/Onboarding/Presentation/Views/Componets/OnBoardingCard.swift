@@ -51,9 +51,9 @@ struct OnBoardingCard: View{
             }
             Spacer()
             Button {
-                //Ir a la siguiente pantalla
+                onButtonTap()
             } label: {
-                Text("Continuar")
+                Text("Siguente")
             }
             .padding()
         }
