@@ -32,4 +32,4 @@ struct AppRouter: View {
         
     }
 }
-static let BaseURL = "https://restcountries.com/v3.1/"
+let BaseURL = "https://restcountries.com/v3.1/"
