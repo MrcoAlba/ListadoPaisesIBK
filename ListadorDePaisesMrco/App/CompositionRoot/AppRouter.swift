@@ -25,7 +25,9 @@ struct AppRouter: View {
 //            .tabItem { Label(String(localized: "tab.favorites"), systemImage: "star") }
         }
         .sheet(isPresented: $isDoingOnboarding) {
-            OnboardingView()
+            OnboardingView(countryDetail: .currentCountry){
+                isDoingOnboarding = false
+            }
         }
         
     }
