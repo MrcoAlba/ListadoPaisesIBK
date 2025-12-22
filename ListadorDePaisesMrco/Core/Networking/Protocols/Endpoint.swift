@@ -9,6 +9,6 @@ import Foundation
 
 struct Endpoint {
     let path: String
-    let queryParameters: [String: Any]
+    let queryParameters: [String: Any]? = nil
     let method: HTTPMethod
 }
