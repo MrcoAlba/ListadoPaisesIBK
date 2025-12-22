@@ -14,4 +14,5 @@ enum HTTPClientError: Error {
     case notFound
     case tooManyRequests
     case serverError
+    case parsingError
 }
