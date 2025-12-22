@@ -7,17 +7,16 @@
 
 import Foundation
 import SwiftUI
-import Combine
 
 @MainActor
-final class OnboardingViewModel: ObservableObject {
+@Observable final class OnboardingViewModel {
 
     enum Step {
         case region
         case borders
     }
 
-    @Published private(set) var step: Step = .region
+    private(set) var step: Step = .region
 
     let countryDetail: CurrentCountryPresentation
 

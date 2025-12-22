@@ -8,11 +8,11 @@
 import SwiftUI
 
 struct OnboardingView: View {
-    @StateObject private var viewModel: OnboardingViewModel
+    @State private var viewModel: OnboardingViewModel
     let onContinue: () -> Void
 
     init(countryDetail: CurrentCountryPresentation, onContinue: @escaping () -> Void) {
-        _viewModel = StateObject(wrappedValue: OnboardingViewModel(countryDetail: countryDetail))
+        _viewModel = State(wrappedValue: OnboardingViewModel(countryDetail: countryDetail))
         self.onContinue = onContinue
     }
 
